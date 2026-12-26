@@ -1,11 +1,10 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
+	"id": "meta-folder-asset-notes",
+	"name": "Folder Asset Notes",
 	"version": "1.0.0",
 	"minAppVersion": "0.15.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
+	"description": "Create or open a Markdown note named after its folder from the file explorer.",
+	"author": "kemus",
+	"authorUrl": "https://github.com/kemus",
 	"isDesktopOnly": false
 }
