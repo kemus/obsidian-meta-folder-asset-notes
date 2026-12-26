@@ -1,4 +1,4 @@
-# Obsidian Folder Notes
+# Folder Asset Notes
 
 Right-click a folder in Obsidian's file explorer and choose **Create or open
 folder note**. The action opens the Markdown note named after that folder, or
